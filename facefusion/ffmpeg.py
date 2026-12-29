@@ -315,7 +315,7 @@ def concat_video(output_path : str, temp_output_paths : List[str]) -> bool:
 	file_descriptor, concat_video_path = tempfile.mkstemp()
 	os.close(file_descriptor)
 
-	with open(concat_video_path, 'w') as concat_video_file:
+	with open(concat_video_path, 'w', encoding = 'utf-8') as concat_video_file:
 		for temp_output_path in temp_output_paths:
 			concat_video_file.write('file \'' + os.path.abspath(temp_output_path) + '\'' + os.linesep)
 		concat_video_file.flush()
