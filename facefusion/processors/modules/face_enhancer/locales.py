@@ -16,5 +16,20 @@ LOCALES : Locales =\
 			'model_dropdown': 'FACE ENHANCER MODEL',
 			'weight_slider': 'FACE ENHANCER WEIGHT'
 		}
+	},
+	'ja':
+	{
+		'help':
+		{
+			'model': '顔を高画質化するモデルを選択する',
+			'blend': '高画質化した顔を元の顔にブレンドする割合を指定する',
+			'weight': '顔に適用する重みを指定する'
+		},
+		'uis':
+		{
+			'blend_slider': '顔高画質化 ブレンド',
+			'model_dropdown': '顔高画質化モデル',
+			'weight_slider': '顔高画質化 重み'
+		}
 	}
 }

@@ -14,5 +14,18 @@ LOCALES : Locales =\
 			'model_dropdown': 'LIP SYNCER MODEL',
 			'weight_slider': 'LIP SYNCER WEIGHT'
 		}
+	},
+	'ja':
+	{
+		'help':
+		{
+			'model': 'リップシンクを行うモデルを選択する',
+			'weight': '唇に適用する重みを指定する'
+		},
+		'uis':
+		{
+			'model_dropdown': 'リップシンクモデル',
+			'weight_slider': 'リップシンク 重み'
+		}
 	}
 }

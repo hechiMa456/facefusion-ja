@@ -40,5 +40,44 @@ LOCALES : Locales =\
 			'mouth_purse_slider': 'FACE EDITOR MOUTH PURSE',
 			'mouth_smile_slider': 'FACE EDITOR MOUTH SMILE'
 		}
+	},
+	'ja':
+	{
+		'help':
+		{
+			'model': '顔を編集するモデルを選択する',
+			'eyebrow_direction': '眉の向きを指定する',
+			'eye_gaze_horizontal': '視線の水平方向を指定する',
+			'eye_gaze_vertical': '視線の垂直方向を指定する',
+			'eye_open_ratio': '目の開き具合を指定する',
+			'lip_open_ratio': '唇の開き具合を指定する',
+			'mouth_grim': 'しかめ口の具合を指定する',
+			'mouth_pout': '尖らせ口の具合を指定する',
+			'mouth_purse': 'すぼめ口の具合を指定する',
+			'mouth_smile': '笑顔の具合を指定する',
+			'mouth_position_horizontal': '口の水平位置を指定する',
+			'mouth_position_vertical': '口の垂直位置を指定する',
+			'head_pitch': '頭部のピッチ（上下角度）を指定する',
+			'head_yaw': '頭部のヨー（左右角度）を指定する',
+			'head_roll': '頭部のロール（傾き角度）を指定する'
+		},
+		'uis':
+		{
+			'eyebrow_direction_slider': '顔編集: 眉の向き',
+			'eye_gaze_horizontal_slider': '顔編集: 視線（左右）',
+			'eye_gaze_vertical_slider': '顔編集: 視線（上下）',
+			'eye_open_ratio_slider': '顔編集: 目の開き具合',
+			'head_pitch_slider': '顔編集: 頭部ピッチ（上下）',
+			'head_roll_slider': '顔編集: 頭部ロール（傾き）',
+			'head_yaw_slider': '顔編集: 頭部ヨー（左右）',
+			'lip_open_ratio_slider': '顔編集: 唇の開き具合',
+			'model_dropdown': '顔編集モデル',
+			'mouth_grim_slider': '顔編集: しかめ口',
+			'mouth_position_horizontal_slider': '顔編集: 口の位置（左右）',
+			'mouth_position_vertical_slider': '顔編集: 口の位置（上下）',
+			'mouth_pout_slider': '顔編集: 尖らせ口',
+			'mouth_purse_slider': '顔編集: すぼめ口',
+			'mouth_smile_slider': '顔編集: 笑顔'
+		}
 	}
 }

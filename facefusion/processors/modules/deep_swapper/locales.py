@@ -14,5 +14,18 @@ LOCALES : Locales =\
 			'model_dropdown': 'DEEP SWAPPER MODEL',
 			'morph_slider': 'DEEP SWAPPER MORPH'
 		}
+	},
+	'ja':
+	{
+		'help':
+		{
+			'model': '顔を入れ替えるモデルを選択する',
+			'morph': 'ソース顔とターゲット顔のモーフィング強度を指定する'
+		},
+		'uis':
+		{
+			'model_dropdown': 'ディープスワッパーモデル',
+			'morph_slider': 'ディープスワッパー モーフィング'
+		}
 	}
 }

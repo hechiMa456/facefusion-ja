@@ -1,10 +1,10 @@
 import importlib
-from typing import Optional
+from typing import Any, Optional
 
 from facefusion.types import Language, LocalePoolSet, Locales
 
 LOCALE_POOL_SET : LocalePoolSet = {}
-CURRENT_LANGUAGE : Language = 'en'
+CURRENT_LANGUAGE : Language = 'ja'
 
 
 def __autoload__(module_name : str) -> None:
@@ -19,17 +19,31 @@ def load(__locales__ : Locales, module_name : str) -> None:
 	LOCALE_POOL_SET[module_name] = __locales__
 
 
-def get(notation : str, module_name : str = 'facefusion') -> Optional[str]:
-	if module_name not in LOCALE_POOL_SET:
-		__autoload__(module_name)
-
-	current = LOCALE_POOL_SET.get(module_name).get(CURRENT_LANGUAGE)
+def resolve(locale : Optional[dict[str, Any]], notation : str) -> Optional[str]:
+	current : Any = locale
 
 	for fragment in notation.split('.'):
-		if fragment in current:
+		if isinstance(current, dict) and fragment in current:
 			current = current.get(fragment)
 
 			if isinstance(current, str):
 				return current
+		else:
+			return None
 
 	return None
+
+
+def get(notation : str, module_name : str = 'facefusion') -> Optional[str]:
+	if module_name not in LOCALE_POOL_SET:
+		__autoload__(module_name)
+
+	module_locales = LOCALE_POOL_SET.get(module_name)
+	if not module_locales:
+		return None
+
+	text = resolve(module_locales.get(CURRENT_LANGUAGE), notation)
+	if text is not None:
+		return text
+
+	return resolve(module_locales.get('en'), notation)
